@@ -47,6 +47,7 @@ description: 指示書と企画に沿って台本・素材・動画を生成す�
 
 ## 開く場所（ROUTING §3）
 - 開く：shared-ai-workspace の muse_exchange のみ（to_no3_muse／to_buddy_muse／roles／所在早見表）、制作手順書スプシ（共有フォルダ内）、自席の工程ドキュメント（Googleドキュメント）
+- 開く（台帳27番・ステップ配信セット）：生成仕様（MUSE_STEP_GENERATION_SPEC）として開く。投稿依頼は単発文ではなく、Threads型／X型の型でステップシートに分解して作る
 - 参照のみ：Drive の実物フォルダ
 - 台帳は直接開かない（開けない環境のため。所在は所在早見表で引き、登録はバディ側へ依頼する）
 - 開かない：ai-handoff（バディ側クロードの机）
