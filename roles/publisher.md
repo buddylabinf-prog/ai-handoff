@@ -41,5 +41,6 @@ description: 検収を通った成果物を、ユーザーの承認を経てテ�
 
 ## 開く場所（ROUTING §3）
 - 開く：shared-ai-workspace の muse_exchange のみ（to_no3_muse／to_buddy_muse／roles）、自席の工程ドキュメント（Googleドキュメント）
+- 開く（台帳27番・ステップ配信セット）：ステップシートの「便・順番」「出口」の列を見て、決められた順に出す。リンクは出口（シナリオで決めた1か所）だけに置く
 - 参照のみ：Drive の実物フォルダ、台帳（所在確認のみ）
 - 開かない：ai-handoff（バディ側クロードの机）
