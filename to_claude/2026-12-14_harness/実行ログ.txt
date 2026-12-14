@@ -1,0 +1,38 @@
+2026-12-14 12:46:51 JST
+~/workspace/orchestration/ops/systems/agent-runner/run_job_kilo.sh ~/workspace/kilo-jobs/2026-12-14_x-post 本文.md
+exit=0 elapsed=140s
+--- 変化したファイル ---
+> 7e31682cd8ced067efac796a48625cbb5812ae74cdb3bc887b49d7d1848acff9  ./本文.md
+範囲外書き込み候補行数: 0
+出力あり: 本文.md (293 bytes)
+with_newlines: 101
+lines: [15, 0, 10, 10, 11, 0, 25, 23]
+url: False
+[0m
+[0m← [0mWrite 本文.md
+Wrote file successfully.
+[0m
+[0m$ [0mpython3 -c "
+s=open('本文.md',encoding='utf-8').read()
+t=s.rstrip(chr(10))
+print('visible:',len(t.replace(chr(10),'')))
+print('with_newlines:',len(t))
+print('url:',('http' in t or 'www.' in t))
+print('profile:', 'プロフィール' in t)
+print(repr(t))
+" && ls -1
+visible: 95
+with_newlines: 102
+url: False
+profile: True
+'肩書き→第一印象、相性は別です。\n\n会話のテンポ→安心感\n距離の詰め方→居心地\n言葉の選び方→伝わり方\n\n相性は肩書きではなく、後半の会話と距離で見えます。\n気になる方はプロフィールから一緒に見直せます。'
+INSTRUCTION.md
+run.log
+実行ログ.txt
+本文.md
+[0m
+判定：合格（本文95字／140字以内、外部リンクなし、プロフ誘導あり、矢印図解を冒頭配置、未投稿）
+気づき：①肩書きは第一印象まで、相性は後半の会話・距離・言葉選びで見える軸に切替 ②画像を作らず矢印行で図解要件を満たし1行目自体に構造を含めた ③実在する導線名・リンクが未確認のため誘導は「プロフィールから」に留めた
+判断軸の更新案：短文＋図解要件時は frontmatter を付けず本文のみとし、矢印行で構造提示を代替する
+範囲外書き込み件数：0
+EXIT:0
