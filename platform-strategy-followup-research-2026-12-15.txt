@@ -1,0 +1,54 @@
+# 媒体別担当案 追加調査メモ — 2026-12-15
+
+## この調査メモの位置づけ
+
+ユーザーによれば、MuseがNotebookLMに蓄積された素材から継続的に抽出し、その内容を生きたスキル・ナレッジとして使っている。このメモの公開Web確認は、その継続抽出を置き換えたり、全知識を確定したりするものではない。この作業ではNotebookLM本体やMuseの最新抽出は読んでいない。ろじん氏の公開Xアカウントは、ユーザーが示した観察対象のひとつである。
+
+媒体別Agentの設計では、案件に関連する最新のMuse抽出を入力に添え、NotebookLMの素材群、抽出日、出典箇所、適用する媒体・面、検証状態、前回版との差分を記録する。外部の公開ベンチマーク、プラットフォーム公式説明、自アカウント実測、ユーザー仮説は区分する。新しい抽出や実測に応じて知識を更新し、一度の公開Web確認を固定ルールにしない。非公開原資料を公開GitHubへ複製しない。
+
+## ろじん氏／Xベンチマーク
+
+公式Xプロフィールは、表示名を「ろじん｜Levela CXO」、IDを@fiction_logとしている。プロフィールと投稿は、本人の公開情報として観察する。[1]
+
+ユーザー共有投稿の公開本文は、X記事のタイトル、市場ニーズ、リリース速度、サムネイル、成果物を見せる引用投稿、実用性と導線を扱う動画目次だった。[2]
+
+ろじん氏の投稿 https://x.com/fiction_log/status/2125187725787857338 は、X公式クリエイター投稿を引用して動画投稿の到達について述べている。X Creators公式投稿は、「動画投稿はXで最も成長が速い形式」「動画投稿はreachとengagementが5倍」「全インプレッションの36%が動画」と主張する。[3] 投稿本文に算出期間、母集団、比較条件、指標定義は示されていない。X公式の発信上の主張として扱い、ろじん氏個人やビノウの成果保証・ベースラインにはせず、動画形式を試す仮説として使う。
+
+Levela公式事例は、ろじん氏がスタッフの投稿内容・タイミング・構成を継続的に確認し、具体的にフィードバックしたと説明する。掲載された2026年4月時点の成果は会社側の報告である。[4] noteのX顧問案内も、複数の成績数値を掲載する本人側の案内である。[5] どちらの実績も一般化した成長率やKPI基準として移植しない。
+
+X専任Agentには、人間が指定した公開ベンチマークの投稿を継続観察させる。記録項目は投稿URL、投稿・観察日時、テーマ、冒頭、構成、媒体形式、CTA、返信・引用の文脈、公開画面で取得可能な数値、プロフィール・リンク遷移、次の行動とする。非公開アナリティクスが得られない項目はunknownとし、可視数値から非公開の成果を推測しない。模倣ではなく構造仮説にし、最新Muse抽出とビノウの対象者・事業目的・受け皿に照らしてテストする。
+
+## Instagram Reelsの共有仮説とAI開示
+
+ユーザーの「かわいい・共感などの反応から、誰かにシェアしたくなる動画が伸びる」という観察は、Reels専任Agentの検証仮説に置く。Meta公式のクリエイター説明は、Reelsのおすすめ適格性、オリジナル性、外部アプリの透かし、冒頭、watch time、skip rate、保存・共有等を扱う。[6] 共有率や視聴継続を測るが、特定感情やシェアが必ず配信拡大を生むとは書かない。高再生動画は、感情のきっかけ、構成、視聴場面を観察して新規の素材・表現へ置き換え、動画や演出の丸写しをしない。
+
+Meta Transparency Center（2026-12-02更新）は、写真のようにリアルなAI生成・AI加工画像、リアルに見えるAI生成・実質加工動画、現実の録音と区別しにくい音声の開示を求める。非写実的な漫画・デジタルアート・アニメーション・明らかな創作効果や、背景ぼかし・色補正等の軽微なAI補助編集は開示不要の例である。必要なラベルのない投稿をシステムが検出すると、おすすめ面（Explore、Reels提案、Feedおすすめ）では推薦対象外となる。既存フォロワーには表示され続ける。繰り返し未開示の場合は、アカウント全体が推薦対象外になる可能性がある。適切なラベル追加、または誤判定に対する審査請求で推薦適格性を回復できる。InstagramはAIラベルを中立的な情報表示とし、ラベルが付いたこと自体への不利益はないと説明する。[7] [8]
+
+したがって「AIコンテンツ全般が制限」と記述しない。素材・制作方法・見た目のリアルさ・AI編集の程度・ラベル要否・ラベル状態・オリジナル性・透かし・アカウントのおすすめ適格性を分けて記録する。
+
+## 参照先
+
+[1] ろじん氏の公開Xプロフィール: https://x.com/fiction_log
+[2] ユーザー共有X投稿: https://x.com/fiction_log/status/2131689089107886348
+[3] X Creators公式投稿: https://x.com/XCreators/status/2123886385828684073
+[4] Levela公式事例: https://levela.co.jp/news/rojin-results-after-joining-levela/
+[5] ろじん氏のX顧問案内: https://note.com/chiharuchi/n/n3083150e4f97
+[6] Instagram公式クリエイター資料: https://creators.instagram.com/meta-creator-boost/how-instagram-decides-who-sees-your-content/
+[7] Meta Transparency Center, Transparency for AI-Generated Media: https://transparency.meta.com/enforcement/taking-action/transparency-for-ai-generated-media/
+[8] Instagram Creators, Evolving Our Approach to Labeling AI-Generated Content: https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content
+
+## @hakase5974 の動画編集・Muse運用Reels
+
+- 2026-11-30 Reel「Claude動画編集の手順」: https://www.instagram.com/hakase5974/reel/DgZCUiNyULC/ — 投稿文で、PCに「素材」「参考」「書き出し」の3フォルダを作り、撮影動画を「素材」、お手本動画を「参考」に置き、Claudeでフォルダを開き、編集の希望を伝える流れを紹介。「指示するだけで最後まで動く」と投稿者は説明する。投稿文はClaude製品のモード、実際の編集エンジン、出力仕様、制限、失敗時の扱いを明らかにしていない。このため、投稿者が実際に採用する構成と、Claude Code/Desktopの公式機能、FFmpeg等を使う再現候補を区別する。
+- 2026-12-14 Reel「SNSをMuseが自動化」: https://www.instagram.com/hakase5974/reel/Dg9UtKRSN_p/ — 企画、台本、画像、動画、チェックのAI担当を分け、役割・ルール・参考投稿を渡すと説明。コメントには「MUSE動画のセンスない」とする視聴者の質問があり、役割分担だけで編集品質が保証されるとは示していない。投稿者は参考投稿・動画を渡して作り方を覚えさせると返信。
+- 2026-12-14 Reel「Muse覚醒プロンプト5選」: https://www.instagram.com/hakase5974/reel/Dg6_6NTM6_N/ — 反論、Deep Research、改善、AI企業編成、自律実行のモードを提示。これは投稿者の公開説明で、具体的な編集指示・編集結果の検証記録ではない。
+
+## Claudeのファイル／コマンド実行機能の公式説明
+
+- Claude Code overview: https://code.claude.com/docs/en/overview — Claude Codeは作業コードベースを読んでファイルを編集し、コマンドを実行するエージェント型開発ツールで、terminal、IDE、Desktop、browser等で利用できると説明。
+- Claude Desktop local access: https://claude.com/docs/third-party/claude-desktop/local-access — Claudeのローカル作業では選択されたworkspace folderへのファイルアクセスが可能。許可フォルダ、read-only、OSアカウント権限、Desktop/Codeのsandbox設定が実行範囲に関係する。ローカルMCPサーバーの権限はworkspace allowlistと別扱い。
+- Claude Code permission modes: https://code.claude.com/docs/en/permission-modes — ファイル編集やshell commandの実行には、default/manual、acceptEdits、auto等の権限モードがあり、承認・安全確認の条件が異なる。
+
+可能な再現方式: Claudeが編集意図・切り出し案・字幕等の作業指示やローカルコマンドを作り、端末にあるFFmpeg等が動画処理を実行する。FFmpegの導入、Claudeの正確な権限、対象フォルダへのアクセスは個別に要確認であり、Instagram投稿文から投稿者の実装を特定できない。ローカルFFmpegが書き出しを担当する設計なら、書き出し自体はClaudeの生成回数ではなく端末の処理となるが、Claudeによる素材解析・指示・コマンド生成はClaudeの利用枠を使う。これは投稿者の主張からの事実ではなく、公式のファイル・コマンド機能に基づく実装案。
+
+試作の受け入れ条件案: 元動画を保存し、編集案（時間区間、カット順、画角、字幕、音声、書き出し先）を再現可能なリストで返す。作業開始前に入力ファイルと参考動画を確認し、出力ファイルの存在・再生可否・長さ・縦横比・音声をffprobe等で検査する。最初は短い1本で環境・権限・書き出しまでを通す。投稿者のフォルダ名・手順だけを完成済み機能や品質保証として扱わない。
